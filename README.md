@@ -1,4 +1,4 @@
-# Multi-Tab Job Scraper
+# Multi-Tab Job Scraper- by Sparsh
 
 **Developer: Sparsh**
 
