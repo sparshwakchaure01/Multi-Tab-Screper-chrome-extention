@@ -1,6 +1,6 @@
 # Multi-Tab Job Scraper- by Sparsh
 
-**Developer: Sparsh**
+## **Developer: Sparsh**
 
 Multi-Tab Job Scraper is a Chrome extension that scrapes job listings from many career/job pages you already have open as browser tabs — open 10, 50, or 100 career pages, click Start, and it works through them in a controlled queue, extracting job listings from each one using local, deterministic heuristics (no AI, no external API). When it finishes, it exports everything to a single Excel (`.xlsx`) file with one row per job, and separately lists any pages it could not reliably process so you can check them by hand. It runs entirely on your machine: no API key, no account, no paid service, and no data leaves your browser except the Excel file you choose to save.
 
